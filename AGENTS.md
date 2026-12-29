@@ -60,6 +60,7 @@ unverändert; tatsächliche Fehler und Einschränkungen nicht verschweigen.
 - Für neue Features immer einen neuen Branch anlegen `feature/xy`
 - Für einen Fix immer einen neuen Branch anlegen `fix/xy`
 - Features und Fixes weiterhin auf eigenen Branches `feature/xy` bzw. `fix/xy` bearbeiten; dafür im bestehenden Projektcheckout den Branch wechseln. Keine zusätzlichen Worktrees anlegen, außer der Nutzer beauftragt sie ausdrücklich.
+- Pull Requests nur für größere, in sich abgeschlossene Schritte öffnen, nicht für jeden Commit oder jede kleine Änderung. Bis dahin Commits auf dem Arbeitsbranch sammeln. Branch- und Freigaberegeln bleiben unverändert.
 - Offene Nutzeränderungen vor einem Branchwechsel schützen. Nicht ungefragt stashen, committen oder verwerfen; wenn ein Wechsel dadurch kollidiert oder Änderungen gefährdet, zuerst klären.
 - Unabhängige Themen getrennt halten. Wenn eine Aufgabe ein neues Thema berührt,
   die Trennung direkt ansprechen, bevor weitere Änderungen vermischt werden.
